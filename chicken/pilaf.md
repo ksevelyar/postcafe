@@ -1,24 +1,18 @@
 # Pilaf
 
-* onion 200g
-* carrot 200g
-* salt 4g
-* cumin 5g
-* barberry 5g
-* oil 15g
+## Ingredients
+- onion 200g
+- carrot 200g
+- salt 4g
+- cumin 5g
+- barberries 5g
+- oil 15g
+- rice 300g
+- water 600g
+- baked chicken 400g
 
-* rice 300g
-* water 600g
-* baked chicken 400g
-
-# stage 1
-* bake chicken
-* caramelize onion and carrot in the oven
-
-# stage 2
-* cook rice with salt and water for 10 minutes
-
-# stage 3
-* mix onion, carrot, oil and the spices in a blender
-* add the souce and chicken to a non-stick pan and cook for 5 min
-* add rice and cook another 5 min
+## Steps
+1. Bake the chicken. Caramelize the onion and carrot in the oven.
+2. Cook the rice with the salt and water for 10 minutes.
+3. Blend the onion, carrot, oil, and spices.
+4. Add the sauce and chicken to a nonstick pan and cook for 5 minutes. Add the rice and cook for another 5 minutes.

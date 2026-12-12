@@ -1,12 +1,14 @@
 # Brownies
-* peanut butter 60g
-* milk 200g
-* allulose + monk fruit 3x 30g
-* alcalized cocoa 45g
-* protein 40g
-* baking powder 5g
-* salt 1g
-* coco flour 10g
 
-# Stage 1
-* bake 5 minutes, 200C
+## Ingredients
+- peanut butter 60g
+- milk 200g
+- allulose and monk fruit sweetener 30g, 3× strength
+- alkalized cocoa 45g
+- protein powder 40g
+- baking powder 5g
+- salt 1g
+- coconut flour 10g
+
+## Steps
+1. Bake at 200°C for 5 minutes.

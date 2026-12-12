@@ -1,10 +1,11 @@
 # Lentil Soup
 
-* lentils 100g
-* water 300g
-* 1 onion
-* 1 carrot
-* 2 cloves garlic
-* smoked paprika 5g
-* salt 3g
-* black pepper
+## Ingredients
+- lentils 100g
+- water 300g
+- onion 1
+- carrot 1
+- garlic cloves 2
+- smoked paprika 5g
+- salt 3g
+- Black pepper

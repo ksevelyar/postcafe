@@ -1,6 +1,7 @@
 # Caucasian
 
-* 15ml vodka
-* 30ml coffee luqueur
-* 45ml cream 10%
-* 200g ice cubes
+## Ingredients
+- vodka 15ml
+- coffee liqueur 30ml
+- cream 45ml, 10% fat
+- ice cubes 200g

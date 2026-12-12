@@ -1,18 +1,17 @@
 # Falafel
-* dried chickpeas 150g
-* onion 200
-* garlic 30
-* cumin 10g
-* salt 5g
-* oil 20g
-* sesame seeds 30g
-* green 50g
 
-## Stage 1
-* soak chickpeas for 12h
+## Ingredients
+- dried chickpeas 150g
+- onion 200
+- garlic 30
+- cumin 10g
+- salt 5g
+- oil 20g
+- sesame seeds 30g
+- cilantro (coriander leaves) 50g
 
-## Stage 2
-* mix all components in blender
-* put the balls on the silicone mat
-* bake for 12 minutes at 200C
-* flip, bake another 4 min
+## Steps
+1. Soak the chickpeas for 12 hours.
+2. Blend all the ingredients.
+3. Place the balls on a silicone mat and bake at 200°C for 12 minutes.
+4. Flip and bake for another 4 minutes.

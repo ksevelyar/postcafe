@@ -1,8 +1,9 @@
 # Chicken Caesar
 
-* grilled chicken breasts 150g
-* romaine lettuce 50g
-* parmesan 20g
-* mayonnaise 20g
-* 1 garlic clove
-* crusty white bread 30g
+## Ingredients
+- grilled chicken breast 150g
+- romaine lettuce 50g
+- Parmesan 20g
+- mayonnaise 20g
+- garlic clove 1
+- crusty white bread 30g
